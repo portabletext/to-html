@@ -49,18 +49,18 @@
   },
   "devDependencies": {
     "@changesets/changelog-github": "^1.0.1",
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.2.0",
     "@sanity/tsconfig": "^2.2.1",
-    "@sanity/tsdown-config": "^0.33.0",
-    "@vitest/coverage-v8": "^5.1.1",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
-    "oxlint-tsgolint": "^7.0.2008",
-    "tsdown": "^0.23.7",
+    "@sanity/tsdown-config": "^0.36.1",
+    "@vitest/coverage-v8": "^5.1.2",
+    "oxfmt": "^0.85.0",
+    "oxlint": "^1.100.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "tsdown": "^0.23.13",
     "typedoc": "^0.28.20",
     "typescript": "6.0.3",
-    "vite": "^8.3.8",
-    "vitest": "^5.1.1"
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=22.12"
